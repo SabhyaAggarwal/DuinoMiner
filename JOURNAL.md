@@ -11,4 +11,4 @@ I forgot to make the journals. It was only one session. I designed the PCB real 
 
 ![DuinoMiner PCB](images/duinominer-pcb.png)
 
-**Total time spent: 6 hours**
+**Total time spent: 3 hours**
